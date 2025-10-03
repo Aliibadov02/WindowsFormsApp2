@@ -10,9 +10,9 @@ namespace FarManager
         {
             InitializeComponent();
 
-            // Sol siyahıya C:\ qovluqlarını yükləyirik
+            
             LoadDirectories("C:\\", listBoxLeft);
-            // Sağ siyahıya D:\ qovluqlarını yükləyirik (əgər varsa)
+        
             if (Directory.Exists("D:\\"))
                 LoadDirectories("D:\\", listBoxRight);
         }
